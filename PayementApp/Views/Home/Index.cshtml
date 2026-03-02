@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Payment Processing</h1>
+
+</div>
+
+<form asp-action="ProcessPayment" method="Post">
+   <input type="number" name="amount" value="100"/>
+ <select name="method">
+     <option value="paypal">Paypal</option>
+     <option value="card">Credit Card</option>
+        <option value="crypto">Crypto Card</option>
+ </select>
+ <button type="submit">Pay Now</button>
+</form>
+<h2>@ViewBag.Result</h2>
